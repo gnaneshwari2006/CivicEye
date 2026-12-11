@@ -1,0 +1,4 @@
+import {MapContainer,TileLayer,Marker,Popup} from 'react-leaflet'
+import L from 'leaflet'
+const marker=new L.Icon({iconUrl:'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',iconRetinaUrl:'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',shadowUrl:'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',iconSize:[25,41],iconAnchor:[12,41]})
+export default function IssueMap({complaints=[]}){return <div className="map-frame"><MapContainer center={[17.385,78.4867]} zoom={11} scrollWheelZoom className="leaflet-map"><TileLayer attribution='&copy; OpenStreetMap contributors' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"/>{complaints.map(c=><Marker key={c.id} position={[c.latitude,c.longitude]} icon={marker}><Popup><b>{c.complaint_code}</b><br/>{c.title}<br/>{c.category} · {c.status}</Popup></Marker>)}</MapContainer></div>}

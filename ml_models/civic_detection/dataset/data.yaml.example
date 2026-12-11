@@ -1,0 +1,12 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: pothole
+  1: garbage
+  2: road_damage
+  3: drainage
+  4: water_leak
+  5: damaged_streetlight

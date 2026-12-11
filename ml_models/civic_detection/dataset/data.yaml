@@ -1,0 +1,6 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names: [pothole, garbage, road_damage, drainage, water_leak, damaged_streetlight]
